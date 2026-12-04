@@ -20,6 +20,7 @@ I build end-to-end Python and web applications—from data ingestion and ML mode
 | **[TaskFlow Full-Stack App](#)** | Software Engineering | Auth, validation, and persistent storage with clean modular architecture |
 | **[Data & Log Analytics Toolkit](#)** | Data Engineering | Automated tabular/log parsing, transformation, and visual reporting |
 
+
 ### Connect
 - **LinkedIn:** [Add your LinkedIn URL]
 - **Portfolio / Live Demos:** [Add your portfolio or deployed app URL]
